@@ -12,7 +12,7 @@
 <br/>
 
 <a href="https://akshzz007.github.io/My-Portfolio/">
-  <img src="https://img.shields.io/badge/EXPLORE%20MY%20PORTFOLIO-C76B9B?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  <img src="https://img.shields.io/badge/EXPLORE%20MY%20PORTFOLIO-C76B9B?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 
 <br/><br/>
@@ -31,8 +31,6 @@
 
 ---
 
-<!-- ================= ABOUT ================= -->
-
 ## 🪻 A Little About Me
 
 Hey! I'm **Akshra Singh**, a Computer Science undergraduate at **Pimpri Chinchwad University, Pune**.
@@ -46,8 +44,6 @@ I'm interested in building useful software, understanding how things work behind
 - 🧠 Always curious about learning something new.
 
 ---
-
-<!-- ================= SKILLS ================= -->
 
 ## ⚙️ Tech Stack
 
@@ -88,8 +84,6 @@ I'm interested in building useful software, understanding how things work behind
 </p>
 
 ---
-
-<!-- ================= PROJECTS ================= -->
 
 ## 🚀 Things I've Built
 
@@ -136,7 +130,11 @@ A student-focused marketplace connecting campus buyers and sellers.
 
 **Tech Stack**
 
-`React` `TypeScript` `Node.js` `Express` `MongoDB`
+`React` `TypeScript` `Node.js` `Express` `MongoDB` `Socket.io`
+
+<a href="https://github.com/akshzz007/CampusCart">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-C76B9B?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </td>
 <td width="50%" valign="top">
@@ -159,8 +157,6 @@ A personal website showcasing my work, skills and developer journey.
 
 ---
 
-<!-- ================= PROBLEM SOLVING ================= -->
-
 ## 🧩 Problem Solving
 
 <div align="center">
@@ -168,15 +164,12 @@ A personal website showcasing my work, skills and developer journey.
 <a href="https://leetcode.com/u/akshzz007/">
 <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a>
-
 <a href="https://www.geeksforgeeks.org/profile/akshra007?tab=activity">
 <img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white"/>
 </a>
-
 <a href="https://www.codechef.com/users/akshzz007">
 <img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
 </a>
-
 <a href="https://codeforces.com/profile/Tiramisu007">
 <img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white"/>
 </a>
@@ -185,25 +178,21 @@ A personal website showcasing my work, skills and developer journey.
 
 ---
 
-<!-- ================= ANALYTICS ================= -->
-
 ## 📊 GitHub Analytics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=akshzz007&show_icons=true&hide_border=true&bg_color=0D0B12&title_color=F2A7C3&text_color=EADCE4&icon_color=E78AB5&rank_icon=github" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=akshzz007&show_icons=true&hide_border=true&bg_color=0D0B12&title_color=F2A7C3&text_color=EADCE4&icon_color=E78AB5&rank_icon=github&cache_seconds=1800" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akshzz007&layout=compact&hide_border=true&bg_color=0D0B12&title_color=F2A7C3&text_color=EADCE4" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akshzz007&layout=compact&hide_border=true&bg_color=0D0B12&title_color=F2A7C3&text_color=EADCE4&cache_seconds=1800" />
 
 <br/><br/>
 
-<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=akshzz007&hide_border=true&background=0D0B12&ring=F2A7C3&fire=E78AB5&currStreakLabel=F2A7C3&sideLabels=EADCE4&dates=BFAAB6&currStreakNum=FFFFFF&sideNums=FFFFFF" />
+<img width="95%" src="https://streak-stats.demolab.com?user=akshzz007&hide_border=true&background=0D0B12&ring=F2A7C3&fire=E78AB5&currStreakLabel=F2A7C3&sideLabels=EADCE4&dates=BFAAB6&currStreakNum=FFFFFF&sideNums=FFFFFF" />
 
 </div>
 
 ---
-
-<!-- ================= SNAKE ================= -->
 
 ## 🐍 Contribution Trail
 
@@ -211,11 +200,11 @@ A personal website showcasing my work, skills and developer journey.
 
 <img src="https://raw.githubusercontent.com/akshzz007/akshzz007/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub Contribution Snake Animation"/>
 
+*Every contribution is a small step forward.*
+
 </div>
 
 ---
-
-<!-- ================= CONTACT ================= -->
 
 ## ☎️ Find Me
 
@@ -237,10 +226,10 @@ A personal website showcasing my work, skills and developer journey.
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=akshzz007&label=VISITORS&color=C76B9B&style=for-the-badge" />
+<img src="https://komarev.com/ghpvc/?username=akshzz007&label=VISITORS&color=C76B9B&style=for-the-badge"/>
 
 </div>
 
-<!-- ================= FOOTER ================= -->
+---
 
 ![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:F2A7C3,50:9D4D79,100:24131F&height=120&section=footer)
