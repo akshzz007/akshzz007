@@ -101,4 +101,56 @@ Explore my projects, skills and developer journey.
 
 [Portfolio](https://akshzz007.github.io/My-Portfolio/) · [LinkedIn](https://www.linkedin.com/in/akshra-singh-0b0031326/) · [GitHub](https://github.com/akshzz007)
 
+</div>   
+
+---
+
+## 🐍 Contribution Activity
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/akshzz007/akshzz007/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution Snake Animation"/>
+
 </div>
+
+## 🌐 Find Me Around the Web
+
+<div align="center">
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://akshzz007.github.io/My-Portfolio/)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/akshra-singh-0b0031326/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/akshzz007)
+[![Gmail](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:akshras479@gmail.com)
+
+</div>
+
+## 🧩 Competitive Programming
+
+<div align="center">
+
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/akshzz007/)
+[![GFG](https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks)](https://www.geeksforgeeks.org/profile/akshra007?tab=activity)
+[![CodeChef](https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef)](https://www.codechef.com/users/akshzz007)
+[![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces)](https://codeforces.com/profile/Tiramisu007)
+
+</div>
+
+## 👀 Profile Visitors
+
+<div align="center">
+
+![Visitors](https://komarev.com/ghpvc/?username=akshzz007&label=PROFILE+VIEWS&color=8B5CF6&style=for-the-badge)
+
+</div>
+
+---
+
+<div align="center">
+
+**Thanks for visiting my profile! ✨**
+
+*Build · Learn · Create · Repeat*
+
+</div>
+
