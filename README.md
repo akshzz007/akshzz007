@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# Hey, I'm Akshra Singh! 👋
+# Hey, I'm Akshra Singh! 🦖
 
 ### Computer Science Student | Software Developer
 
